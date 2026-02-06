@@ -10,6 +10,8 @@ Miyazaki,
 
 my neighbor totoro,
 my neighbour totoro,
+neighbor totoro,
+neighbour totoro,
 totoro,
 Tonari no Totoro,
 mon voisin totoro,
