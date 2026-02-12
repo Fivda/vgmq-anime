@@ -9,3 +9,4 @@ Action, Sci-Fi,
 
 guilty gear strive,
 guilty gear strive dual rulers,
+dual rulers,

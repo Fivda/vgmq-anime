@@ -10,6 +10,7 @@ Action, Adventure, Sci-Fi
 kaiju no 8,
 kaiju no.8,
 Kaiju n°8,
+kaiju number 8,
 8kaijuu,
 8kaiju,
 kaijuu 8-gou,
