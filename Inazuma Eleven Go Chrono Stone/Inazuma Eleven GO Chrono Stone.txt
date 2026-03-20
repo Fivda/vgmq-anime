@@ -7,6 +7,6 @@ OLM,
 Sports,
 
 
-inazuma eleven,
-inazuma eleven go,
 inazuma eleven go chrono stone,
+inazuma eleven go,
+inazuma eleven,

@@ -4,7 +4,7 @@ https://anilist.co/anime/104722/Assassins-Pride
 TV,
 Light Novel,
 EMT Squared,
-Fantasy,
+Action, Comedy, Drama, Fantasy, Mystery, Romance
 
 
 Assassins Pride,

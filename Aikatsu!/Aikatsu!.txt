@@ -8,3 +8,9 @@ Music,
 
 
 aikatsu,
+aikatsu idol katsudou,
+aikatsu idol katsudo,
+idol katsudou,
+idol katsudo,
+aikatsu idol activities,
+idol activities,

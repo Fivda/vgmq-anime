@@ -3,9 +3,10 @@ https://anilist.co/anime/154979/A-Turtles-Shell-is-a-Humans-Ribs/
 2022,
 Movie,
 Picture Book,
-Unknown Studio,
+Type Zero,
 Slice of Life,
 
 
 A Turtle's Shell is a Human's Ribs,
+A Turtle Shell is a Human Ribs,
 Kame no Koura wa Abarabone,

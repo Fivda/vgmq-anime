@@ -4,7 +4,7 @@ https://anilist.co/anime/21648/Aikatsu-Stars/
 TV,
 Bandai Namco Pictures,
 Video Game,
-Music,
+Music, comedy,
 
 
 aikatsu stars,

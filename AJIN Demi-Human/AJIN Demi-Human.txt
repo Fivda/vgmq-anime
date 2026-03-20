@@ -9,4 +9,6 @@ Adventure, Horror, Mystery, Supernatural
 
 ajin,
 AJIN Demi-Human,
-ajin demi human
+ajin demi human,
+ajin semi-humain,
+ajin semi humain,

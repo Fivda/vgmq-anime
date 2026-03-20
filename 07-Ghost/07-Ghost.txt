@@ -9,6 +9,6 @@ Action, Fantasy,
 
 07-Ghost,
 07 Ghost,
-Seven Ghost,
 7 Ghosts,
-The Seven Ghosts,
+Seven Ghosts,
+Seventh Ghosts,
