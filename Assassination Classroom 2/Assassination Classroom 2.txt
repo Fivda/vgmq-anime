@@ -4,7 +4,8 @@ https://anilist.co/anime/21170/Ansatsu-Kyoushitsu-2
 TV,
 Manga,
 Lerche,
-Action, Comedy, Drama, Supernatural
+Action, Comedy, Drama, Supernatural,
+Shonen Jump,
 
 
 Assassination Classroom,

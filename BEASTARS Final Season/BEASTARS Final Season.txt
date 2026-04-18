@@ -4,7 +4,7 @@ https://anilist.co/anime/136880/BEASTARS-Final-Season-Part-1/
 ONA,
 Manga,
 Orange,
-Drama, Mystery, Psychological, Slice of Life
+Drama, Mystery, Psychological, Slice of Life, Romance
 
 
 beastars,

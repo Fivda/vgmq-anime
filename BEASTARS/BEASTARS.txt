@@ -4,7 +4,7 @@ https://anilist.co/anime/107660/BEASTARS/
 TV,
 Manga,
 Orange,
-Drama, Slice of Life, Psychological, Romance,
+Drama, Slice of Life, Psychological, Romance, Mystery,
 
 
 BEASTARS,

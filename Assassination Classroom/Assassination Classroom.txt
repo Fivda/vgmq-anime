@@ -4,7 +4,8 @@ https://anilist.co/anime/20755/Ansatsu-Kyoushitsu/
 TV,
 Manga,
 Lerche,
-Action, Comedy, Supernatural,
+Action, Comedy, Supernatural, Drama,
+Shonen Jump,
 
 
 Assassination Classroom,

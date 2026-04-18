@@ -4,10 +4,9 @@ https://anilist.co/anime/929/Aura-Battler-Dunbine/
 TV,
 Original,
 Sunrise,
-Adventure, Mecha, Sci-Fi,
+Adventure, Mecha, Sci-Fi, Fantasy,
 
 
 Aura Battler Dunbine,
-Holy Warrior Dunbine,
 Seisenshi Dunbine,
 dunbine,

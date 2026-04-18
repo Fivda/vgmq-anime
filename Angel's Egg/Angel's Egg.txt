@@ -4,10 +4,11 @@ https://anilist.co/anime/885/Tenshi-no-Tamago/
 OVA,
 Original,
 Studio DEEN,
-Drama, Fantasy,
+Drama, Fantasy, Psychological,
 
 
 Angel's Egg,
+angel egg,
 tenshi no tamago,
 l'oeuf de l'ange,
 oeuf de l'ange,
