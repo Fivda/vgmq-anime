@@ -9,3 +9,4 @@ Action, Comedy, Ecchi, Fantasy, Mahou Shoujo
 
 Fate/kaleid liner Prisma Illya,
 Fate kaleid liner Prisma Illya,
+fate kaleid liner,

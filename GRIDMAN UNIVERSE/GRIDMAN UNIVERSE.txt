@@ -1,7 +1,7 @@
 GRIDMAN UNIVERSE
 https://anilist.co/anime/142684/GRIDMAN-UNIVERSE/
 2023,
-Movier,
+Movie,
 Original,
 Trigger,
 Action, Mecha, Romance, Sci-Fi
