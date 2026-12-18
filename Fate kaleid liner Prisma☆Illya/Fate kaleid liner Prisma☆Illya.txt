@@ -7,6 +7,9 @@ SILVER LINK.,
 Action, Comedy, Ecchi, Fantasy, Mahou Shoujo
 
 
+fate/kaleid,
+fate kaleid,
 Fate/kaleid liner Prisma Illya,
 Fate kaleid liner Prisma Illya,
+fate/kaleid liner,
 fate kaleid liner,

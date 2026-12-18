@@ -4,7 +4,7 @@ https://anilist.co/anime/178749/Magical-Sisters-LuluttoLilly/
 TV,
 Original,
 Studio Pierrot,
-Mahou Shoujo,
+Mahou Shoujo, Music,
 
 
 Magical Sisters LuluttoLilly,
